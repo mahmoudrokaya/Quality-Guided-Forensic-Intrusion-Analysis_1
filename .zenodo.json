@@ -1,0 +1,56 @@
+{
+  "title": "Quality-Guided Fusion of Semantic Network-Flow Views for Forensic Intrusion Analysis: Source Code and Experimental Results",
+  "description": "Research software and aggregate experimental results associated with the manuscript 'Quality-Guided Fusion of Semantic Network-Flow Views for Forensic Intrusion Analysis'. The framework organizes network-flow features into six semantic evidence views and uses Forensic Evidence Reliability Fusion (FERF), combining validation-selected view importance with record-specific integrity, information-quality and temporal reliability. Fused attack probability and investigation confidence are distinguished in structured forensic outputs. Four public benchmarks were considered: CICIDS2017, CSE-CIC-IDS2018, UNSW-NB15 and BoT-IoT. Complete quantitative evaluation is reported for CICIDS2017 and CSE-CIC-IDS2018 only; the other two did not satisfy the implemented readiness criteria. Experimental materials cover conventional baselines, multi-view and fusion evaluation, ablation and controlled evidence degradation, auxiliary cross-dataset evaluation, efficiency, scalability and repeated cross-validation with statistical analysis. Original and processed datasets, record-level predictions, trained models, and large intermediate artifacts are not redistributed in this release. Obtain benchmark data directly from the original providers.",
+  "creators": [
+    {
+      "name": "Rokaya, Mahmoud",
+      "affiliation": "Taif University"
+    },
+    {
+      "name": "Ghaben, Ayman",
+      "affiliation": "Amman Arab University"
+    },
+    {
+      "name": "Haj Qasem, Mais",
+      "affiliation": "Amman Arab University"
+    },
+    {
+      "name": "Ibrahim, Dyala",
+      "affiliation": "Middle East University"
+    },
+    {
+      "name": "Alyanbaawi, Ashraf",
+      "affiliation": "Taibah University"
+    },
+    {
+      "name": "Almars, Abdulqader M.",
+      "affiliation": "Northern Border University"
+    },
+    {
+      "name": "Elmarhomy, Ghada",
+      "affiliation": "Taibah University"
+    },
+    {
+      "name": "Atlam, Elsayed",
+      "affiliation": "Taibah University; Tanta University"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "digital forensics",
+    "network forensics",
+    "network intrusion investigation",
+    "semantic network-flow views",
+    "forensic evidence synthesis",
+    "reliability-aware evidence fusion",
+    "FERF",
+    "multi-view learning",
+    "investigation confidence",
+    "forensic decision support",
+    "reproducible research"
+  ]
+}

@@ -1,0 +1,15 @@
+# Reconstructed dependency list from the audited scientific Python imports.
+# The manuscript records scikit-learn 1.7.2 in the archived evidence.
+# It reports XGBoost serialization version 3.2.0, not a fully verified
+# package/environment lock. Other versions were not independently confirmed.
+# Resolve and record the actual environment before claiming exact replay.
+numpy
+pandas
+scikit-learn==1.7.2
+xgboost
+lightgbm
+catboost
+scipy
+matplotlib
+pyarrow
+psutil

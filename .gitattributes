@@ -1,0 +1,28 @@
+# Stable text encoding and line endings for repository-level metadata.
+* text=auto
+/README.md text eol=lf
+/LICENSE text eol=lf
+/CITATION.cff text eol=lf
+/.zenodo.json text eol=lf
+/.gitignore text eol=lf
+/.gitattributes text eol=lf
+/requirements.txt text eol=lf
+/REPRODUCIBILITY.md text eol=lf
+/DATA_AVAILABILITY.md text eol=lf
+/RESULTS_INDEX.md text eol=lf
+/CHANGELOG.md text eol=lf
+/MANIFEST.sha256 text eol=lf
+
+# Preserve audited source/results bytes; disable line-ending normalization
+# for the existing experimental artifacts. This does not disable text diffs.
+/Code/** -text
+/Results/** -text
+
+# Image/binary files, if included as reviewed aggregate figures.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+
+# No export-ignore rules: the tagged release must retain the metadata,
+# scientific implementation and selected aggregate experimental results.
