@@ -1,0 +1,4 @@
+removed,representative,partition,rows,different
+ct_ftp_cmd,is_ftp_login,train,140272,0
+ct_ftp_cmd,is_ftp_login,validation,18709,0
+ct_ftp_cmd,is_ftp_login,test,73649,8

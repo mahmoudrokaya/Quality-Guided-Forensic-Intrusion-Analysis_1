@@ -1,0 +1,5 @@
+dataset,rule,threshold,n,changed,minimum,groups,tie_size,adaptive_alerts,best_frozen_count,rounded6,rounded10
+U,H,0.62,73649,8,7,49520,182,47751,47756,7,7
+U,L,0.64,73649,2515,734,49520,182,48671,48703,734,734
+U,H+,0.62,73649,8,7,49520,182,47751,47756,7,7
+U,L+,0.64,73649,2515,734,49520,182,48671,48703,734,734
