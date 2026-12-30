@@ -1,0 +1,548 @@
+{
+  "stats": {
+    "dst_port": [
+      0.0,
+      80.0,
+      61386.02000000002
+    ],
+    "protocol": [
+      0.0,
+      6.0,
+      17.0
+    ],
+    "flow_duration": [
+      1.0,
+      26099.0,
+      118128267.52000001
+    ],
+    "tot_fwd_pkts": [
+      1.0,
+      2.0,
+      31.0
+    ],
+    "tot_bwd_pkts": [
+      0.0,
+      1.0,
+      36.0
+    ],
+    "totlen_fwd_pkts": [
+      0.0,
+      44.0,
+      2379.0200000000186
+    ],
+    "totlen_bwd_pkts": [
+      0.0,
+      106.0,
+      21734.0
+    ],
+    "fwd_pkt_len_max": [
+      0.0,
+      41.0,
+      935.0
+    ],
+    "fwd_pkt_len_min": [
+      0.0,
+      0.0,
+      64.0
+    ],
+    "fwd_pkt_len_mean": [
+      0.0,
+      37.0,
+      198.77777099609375
+    ],
+    "fwd_pkt_len_std": [
+      0.0,
+      0.0,
+      418.14471435546875
+    ],
+    "bwd_pkt_len_max": [
+      0.0,
+      99.0,
+      1460.0
+    ],
+    "bwd_pkt_len_min": [
+      0.0,
+      0.0,
+      206.0
+    ],
+    "bwd_pkt_len_mean": [
+      0.0,
+      68.0,
+      843.1389953613282
+    ],
+    "bwd_pkt_len_std": [
+      0.0,
+      0.0,
+      688.30521484375
+    ],
+    "flow_byts_s": [
+      0.0,
+      839.3808898925781,
+      1102383.0
+    ],
+    "flow_pkts_s": [
+      0.02320220531895757,
+      117.24833679199219,
+      1000000.0
+    ],
+    "flow_iat_mean": [
+      1.0,
+      12943.0,
+      86200000.0
+    ],
+    "flow_iat_std": [
+      0.0,
+      95.45941925048828,
+      16777716.12000002
+    ],
+    "flow_iat_max": [
+      1.0,
+      22856.0,
+      86231510.88000001
+    ],
+    "flow_iat_min": [
+      0.0,
+      57.0,
+      86200000.0
+    ],
+    "fwd_iat_tot": [
+      0.0,
+      8844.0,
+      118035573.76
+    ],
+    "fwd_iat_mean": [
+      0.0,
+      5089.66650390625,
+      86200000.0
+    ],
+    "fwd_iat_std": [
+      0.0,
+      0.0,
+      22670828.96
+    ],
+    "fwd_iat_max": [
+      0.0,
+      8694.0,
+      86221105.28
+    ],
+    "fwd_iat_min": [
+      0.0,
+      41.0,
+      86200000.0
+    ],
+    "bwd_iat_tot": [
+      0.0,
+      0.0,
+      117742122.08
+    ],
+    "bwd_iat_mean": [
+      0.0,
+      0.0,
+      10640717.34
+    ],
+    "bwd_iat_std": [
+      0.0,
+      0.0,
+      21127831.880000018
+    ],
+    "bwd_iat_max": [
+      0.0,
+      0.0,
+      58954548.64
+    ],
+    "bwd_iat_min": [
+      0.0,
+      0.0,
+      703065.2000000011
+    ],
+    "fwd_psh_flags": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "fwd_urg_flags": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fwd_header_len": [
+      0.0,
+      40.0,
+      712.0
+    ],
+    "bwd_header_len": [
+      0.0,
+      16.0,
+      764.0
+    ],
+    "fwd_pkts_s": [
+      0.022721728645265102,
+      64.3004150390625,
+      1000000.0
+    ],
+    "bwd_pkts_s": [
+      0.0,
+      3.520911931991577,
+      90909.09375
+    ],
+    "pkt_len_min": [
+      0.0,
+      0.0,
+      64.0
+    ],
+    "pkt_len_max": [
+      0.0,
+      100.0,
+      1460.0
+    ],
+    "pkt_len_mean": [
+      0.0,
+      54.33333206176758,
+      500.0
+    ],
+    "pkt_len_std": [
+      0.0,
+      34.64101791381836,
+      639.111572265625
+    ],
+    "pkt_len_var": [
+      0.0,
+      1200.0,
+      408463.625
+    ],
+    "fin_flag_cnt": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rst_flag_cnt": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "psh_flag_cnt": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "ack_flag_cnt": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "urg_flag_cnt": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "ece_flag_cnt": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "down_up_ratio": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "pkt_size_avg": [
+      0.0,
+      74.5,
+      520.9033972167982
+    ],
+    "subflow_bwd_byts": [
+      0.0,
+      106.0,
+      21734.0
+    ],
+    "init_fwd_win_byts": [
+      -1.0,
+      913.0,
+      65535.0
+    ],
+    "init_bwd_win_byts": [
+      -1.0,
+      -1.0,
+      63764.0
+    ],
+    "fwd_act_data_pkts": [
+      0.0,
+      0.0,
+      16.0
+    ],
+    "fwd_seg_size_min": [
+      0.0,
+      20.0,
+      32.0
+    ],
+    "active_mean": [
+      0.0,
+      0.0,
+      3003767.14
+    ],
+    "active_std": [
+      0.0,
+      0.0,
+      988186.8150000005
+    ],
+    "active_max": [
+      0.0,
+      0.0,
+      4000170.1
+    ],
+    "active_min": [
+      0.0,
+      0.0,
+      2899042.8600000036
+    ],
+    "idle_mean": [
+      0.0,
+      0.0,
+      86209760.64
+    ],
+    "idle_std": [
+      0.0,
+      0.0,
+      2988904.260000013
+    ],
+    "idle_max": [
+      0.0,
+      0.0,
+      86212097.12
+    ],
+    "idle_min": [
+      0.0,
+      0.0,
+      86209760.64
+    ],
+    "src_port": [
+      0.0,
+      52422.0,
+      65217.0
+    ]
+  },
+  "aliases": {
+    "syn_flag_cnt": "fwd_psh_flags",
+    "cwe_flag_count": "fwd_urg_flags",
+    "fwd_seg_size_avg": "fwd_pkt_len_mean",
+    "bwd_seg_size_avg": "bwd_pkt_len_mean",
+    "subflow_fwd_pkts": "tot_fwd_pkts",
+    "subflow_fwd_byts": "totlen_fwd_pkts",
+    "subflow_bwd_pkts": "tot_bwd_pkts"
+  },
+  "constant": [
+    "bwd_psh_flags",
+    "bwd_urg_flags",
+    "fwd_byts_b_avg",
+    "fwd_pkts_b_avg",
+    "fwd_blk_rate_avg",
+    "bwd_byts_b_avg",
+    "bwd_pkts_b_avg",
+    "bwd_blk_rate_avg"
+  ],
+  "views": {
+    "volume": [
+      "active_max",
+      "active_mean",
+      "active_min",
+      "active_std",
+      "bwd_header_len",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_std",
+      "flow_iat_max",
+      "flow_iat_mean",
+      "flow_iat_min",
+      "flow_iat_std",
+      "fwd_header_len",
+      "fwd_iat_max",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_std",
+      "fwd_seg_size_min",
+      "idle_max",
+      "idle_mean",
+      "idle_min",
+      "idle_std",
+      "pkt_len_max",
+      "pkt_len_mean",
+      "pkt_len_min",
+      "pkt_len_std",
+      "pkt_len_var",
+      "pkt_size_avg",
+      "totlen_bwd_pkts",
+      "totlen_fwd_pkts"
+    ],
+    "temporal": [
+      "active_max",
+      "active_mean",
+      "active_min",
+      "active_std",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_tot",
+      "flow_duration",
+      "flow_iat_max",
+      "flow_iat_mean",
+      "flow_iat_min",
+      "flow_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_iat_tot",
+      "idle_max",
+      "idle_mean",
+      "idle_min",
+      "idle_std"
+    ],
+    "transport": [
+      "bwd_header_len",
+      "dst_port",
+      "fwd_header_len",
+      "protocol",
+      "src_port"
+    ],
+    "flags_errors": [
+      "ack_flag_cnt",
+      "ece_flag_cnt",
+      "fin_flag_cnt",
+      "fwd_psh_flags",
+      "fwd_urg_flags",
+      "psh_flag_cnt",
+      "rst_flag_cnt",
+      "urg_flag_cnt"
+    ],
+    "directional": [
+      "bwd_header_len",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_tot",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_std",
+      "bwd_pkts_s",
+      "dst_port",
+      "fwd_act_data_pkts",
+      "fwd_header_len",
+      "fwd_iat_max",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_iat_tot",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_std",
+      "fwd_pkts_s",
+      "fwd_psh_flags",
+      "fwd_seg_size_min",
+      "fwd_urg_flags",
+      "init_bwd_win_byts",
+      "init_fwd_win_byts",
+      "src_port",
+      "subflow_bwd_byts",
+      "tot_bwd_pkts",
+      "tot_fwd_pkts",
+      "totlen_bwd_pkts",
+      "totlen_fwd_pkts"
+    ],
+    "general": [
+      "down_up_ratio",
+      "flow_byts_s",
+      "flow_pkts_s"
+    ]
+  },
+  "blocks": {
+    "timing": [
+      "active_max",
+      "active_mean",
+      "active_min",
+      "active_std",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_tot",
+      "bwd_pkts_s",
+      "flow_byts_s",
+      "flow_duration",
+      "flow_iat_max",
+      "flow_iat_mean",
+      "flow_iat_min",
+      "flow_iat_std",
+      "flow_pkts_s",
+      "fwd_iat_max",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_iat_tot",
+      "fwd_pkts_s",
+      "idle_max",
+      "idle_mean",
+      "idle_min",
+      "idle_std"
+    ],
+    "reverse": [
+      "bwd_header_len",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_tot",
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_std",
+      "bwd_pkts_s",
+      "init_bwd_win_byts",
+      "subflow_bwd_byts",
+      "tot_bwd_pkts",
+      "totlen_bwd_pkts"
+    ],
+    "counters": [
+      "bwd_pkt_len_max",
+      "bwd_pkt_len_mean",
+      "bwd_pkt_len_min",
+      "bwd_pkt_len_std",
+      "bwd_pkts_s",
+      "flow_byts_s",
+      "flow_pkts_s",
+      "fwd_act_data_pkts",
+      "fwd_pkt_len_max",
+      "fwd_pkt_len_mean",
+      "fwd_pkt_len_min",
+      "fwd_pkt_len_std",
+      "fwd_pkts_s",
+      "fwd_seg_size_min",
+      "init_bwd_win_byts",
+      "init_fwd_win_byts",
+      "pkt_len_max",
+      "pkt_len_mean",
+      "pkt_len_min",
+      "pkt_len_std",
+      "pkt_len_var",
+      "pkt_size_avg",
+      "subflow_bwd_byts",
+      "tot_bwd_pkts",
+      "tot_fwd_pkts",
+      "totlen_bwd_pkts",
+      "totlen_fwd_pkts"
+    ]
+  },
+  "mode": "port"
+}

@@ -1,0 +1,4 @@
+part,original,retained,positive,distinct,sources
+training,699999,699999,103918,605613,10
+validation,100000,82202,10258,81877,10
+test,200001,162998,20360,161929,10

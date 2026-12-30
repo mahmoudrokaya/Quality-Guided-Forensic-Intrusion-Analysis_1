@@ -1,0 +1,542 @@
+{
+  "stats": {
+    "destination_port": [
+      53.0,
+      80.0,
+      61920.0
+    ],
+    "flow_duration": [
+      3.0,
+      50473.0,
+      117898363.04
+    ],
+    "total_fwd_packets": [
+      1.0,
+      2.0,
+      51.0
+    ],
+    "total_backward_packets": [
+      0.0,
+      2.0,
+      62.0
+    ],
+    "total_length_of_fwd_packets": [
+      0.0,
+      66.0,
+      11601.0
+    ],
+    "total_length_of_bwd_packets": [
+      0.0,
+      154.0,
+      81219.74000000069
+    ],
+    "fwd_packet_length_max": [
+      0.0,
+      40.0,
+      3345.0
+    ],
+    "fwd_packet_length_min": [
+      0.0,
+      2.0,
+      78.0
+    ],
+    "fwd_packet_length_mean": [
+      0.0,
+      36.0,
+      1326.4666748046875
+    ],
+    "fwd_packet_length_std": [
+      0.0,
+      0.0,
+      1183.4307861328125
+    ],
+    "bwd_packet_length_max": [
+      0.0,
+      97.0,
+      10135.0
+    ],
+    "bwd_packet_length_min": [
+      0.0,
+      0.0,
+      252.0
+    ],
+    "bwd_packet_length_mean": [
+      0.0,
+      88.0,
+      2898.75
+    ],
+    "bwd_packet_length_std": [
+      0.0,
+      0.0,
+      4128.3193359375
+    ],
+    "flow_bytes_s": [
+      0.0,
+      3728.0439453125,
+      12333333.0
+    ],
+    "flow_packets_s": [
+      0.06058397844433785,
+      70.99180603027344,
+      750000.0
+    ],
+    "flow_iat_mean": [
+      2.0,
+      20379.666015625,
+      22020227.28000001
+    ],
+    "flow_iat_std": [
+      0.0,
+      12000.65625,
+      35600000.0
+    ],
+    "flow_iat_max": [
+      2.0,
+      46335.0,
+      99900000.0
+    ],
+    "flow_iat_min": [
+      0.0,
+      4.0,
+      775971.180000003
+    ],
+    "fwd_iat_total": [
+      0.0,
+      49.0,
+      118000000.0
+    ],
+    "fwd_iat_mean": [
+      0.0,
+      48.0,
+      60803893.360001825
+    ],
+    "fwd_iat_std": [
+      0.0,
+      0.0,
+      44500000.0
+    ],
+    "fwd_iat_max": [
+      0.0,
+      49.0,
+      100000000.0
+    ],
+    "fwd_iat_min": [
+      0.0,
+      3.0,
+      60803893.360001825
+    ],
+    "bwd_iat_total": [
+      0.0,
+      3.0,
+      117000000.0
+    ],
+    "bwd_iat_mean": [
+      0.0,
+      3.0,
+      58156828.16
+    ],
+    "bwd_iat_std": [
+      0.0,
+      0.0,
+      40200000.0
+    ],
+    "bwd_iat_max": [
+      0.0,
+      3.0,
+      98900000.0
+    ],
+    "bwd_iat_min": [
+      0.0,
+      3.0,
+      58100000.0
+    ],
+    "fwd_psh_flags": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "fwd_urg_flags": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fwd_header_length": [
+      20.0,
+      64.0,
+      1384.0
+    ],
+    "bwd_header_length": [
+      0.0,
+      40.0,
+      1640.0
+    ],
+    "fwd_packets_s": [
+      0.031218064799904823,
+      38.48670196533203,
+      750000.0
+    ],
+    "bwd_packets_s": [
+      0.0,
+      19.3223819732666,
+      71428.5703125
+    ],
+    "min_packet_length": [
+      0.0,
+      2.0,
+      74.0
+    ],
+    "max_packet_length": [
+      0.0,
+      102.0,
+      10135.0
+    ],
+    "packet_length_mean": [
+      0.0,
+      63.42856979370117,
+      1292.5555419921875
+    ],
+    "packet_length_std": [
+      0.0,
+      32.31563186645508,
+      3074.2727685546884
+    ],
+    "packet_length_variance": [
+      0.0,
+      1044.300048828125,
+      9451152.400000006
+    ],
+    "fin_flag_count": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rst_flag_count": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "psh_flag_count": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "ack_flag_count": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "urg_flag_count": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "ece_flag_count": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "down_up_ratio": [
+      0.0,
+      1.0,
+      3.0
+    ],
+    "average_packet_size": [
+      0.0,
+      80.75,
+      1454.125
+    ],
+    "subflow_bwd_bytes": [
+      0.0,
+      154.0,
+      81219.74000000069
+    ],
+    "init_win_bytes_forward": [
+      -1.0,
+      251.0,
+      65535.0
+    ],
+    "init_win_bytes_backward": [
+      -1.0,
+      0.0,
+      45260.0
+    ],
+    "act_data_pkt_fwd": [
+      0.0,
+      1.0,
+      29.0
+    ],
+    "min_seg_size_forward": [
+      20.0,
+      20.0,
+      40.0
+    ],
+    "active_mean": [
+      0.0,
+      0.0,
+      2666275.0100000165
+    ],
+    "active_std": [
+      0.0,
+      0.0,
+      1207450.0275000008
+    ],
+    "active_max": [
+      0.0,
+      0.0,
+      4386334.240000005
+    ],
+    "active_min": [
+      0.0,
+      0.0,
+      1878999.9800000037
+    ],
+    "idle_mean": [
+      0.0,
+      0.0,
+      99800000.0
+    ],
+    "idle_std": [
+      0.0,
+      0.0,
+      23100000.0
+    ],
+    "idle_max": [
+      0.0,
+      0.0,
+      99900000.0
+    ],
+    "idle_min": [
+      0.0,
+      0.0,
+      99800000.0
+    ]
+  },
+  "aliases": {
+    "syn_flag_count": "fwd_psh_flags",
+    "cwe_flag_count": "fwd_urg_flags",
+    "avg_fwd_segment_size": "fwd_packet_length_mean",
+    "avg_bwd_segment_size": "bwd_packet_length_mean",
+    "fwd_header_length_1": "fwd_header_length",
+    "subflow_fwd_packets": "total_fwd_packets",
+    "subflow_fwd_bytes": "total_length_of_fwd_packets",
+    "subflow_bwd_packets": "total_backward_packets"
+  },
+  "constant": [
+    "bwd_psh_flags",
+    "bwd_urg_flags",
+    "fwd_avg_bytes_bulk",
+    "fwd_avg_packets_bulk",
+    "fwd_avg_bulk_rate",
+    "bwd_avg_bytes_bulk",
+    "bwd_avg_packets_bulk",
+    "bwd_avg_bulk_rate"
+  ],
+  "views": {
+    "volume": [
+      "active_max",
+      "active_mean",
+      "active_min",
+      "active_std",
+      "average_packet_size",
+      "bwd_header_length",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_total",
+      "bwd_packet_length_max",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_min",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "flow_bytes_s",
+      "flow_iat_max",
+      "flow_iat_mean",
+      "flow_iat_min",
+      "flow_iat_std",
+      "flow_packets_s",
+      "fwd_header_length",
+      "fwd_iat_max",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_iat_total",
+      "fwd_packet_length_max",
+      "fwd_packet_length_mean",
+      "fwd_packet_length_min",
+      "fwd_packet_length_std",
+      "fwd_packets_s",
+      "idle_max",
+      "idle_mean",
+      "idle_min",
+      "idle_std",
+      "init_win_bytes_backward",
+      "init_win_bytes_forward",
+      "max_packet_length",
+      "min_packet_length",
+      "min_seg_size_forward",
+      "packet_length_mean",
+      "packet_length_std",
+      "packet_length_variance",
+      "subflow_bwd_bytes",
+      "total_backward_packets",
+      "total_fwd_packets",
+      "total_length_of_bwd_packets",
+      "total_length_of_fwd_packets"
+    ],
+    "temporal": [
+      "active_max",
+      "active_mean",
+      "active_min",
+      "active_std",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_total",
+      "flow_duration",
+      "flow_iat_max",
+      "flow_iat_mean",
+      "flow_iat_min",
+      "flow_iat_std",
+      "fwd_iat_max",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_iat_total",
+      "idle_max",
+      "idle_mean",
+      "idle_min",
+      "idle_std"
+    ],
+    "transport": [
+      "bwd_header_length",
+      "destination_port",
+      "fwd_header_length"
+    ],
+    "flags_errors": [
+      "ack_flag_count",
+      "ece_flag_count",
+      "fin_flag_count",
+      "fwd_psh_flags",
+      "fwd_urg_flags",
+      "psh_flag_count",
+      "rst_flag_count",
+      "urg_flag_count"
+    ],
+    "directional": [
+      "act_data_pkt_fwd",
+      "bwd_header_length",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_total",
+      "bwd_packet_length_max",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_min",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "destination_port",
+      "fwd_header_length",
+      "fwd_iat_max",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_iat_total",
+      "fwd_packet_length_max",
+      "fwd_packet_length_mean",
+      "fwd_packet_length_min",
+      "fwd_packet_length_std",
+      "fwd_packets_s",
+      "fwd_psh_flags",
+      "fwd_urg_flags",
+      "init_win_bytes_backward",
+      "init_win_bytes_forward",
+      "min_seg_size_forward",
+      "subflow_bwd_bytes",
+      "total_backward_packets",
+      "total_fwd_packets",
+      "total_length_of_bwd_packets",
+      "total_length_of_fwd_packets"
+    ]
+  },
+  "blocks": {
+    "timing": [
+      "active_max",
+      "active_mean",
+      "active_min",
+      "active_std",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_total",
+      "bwd_packets_s",
+      "flow_bytes_s",
+      "flow_duration",
+      "flow_iat_max",
+      "flow_iat_mean",
+      "flow_iat_min",
+      "flow_iat_std",
+      "flow_packets_s",
+      "fwd_iat_max",
+      "fwd_iat_mean",
+      "fwd_iat_min",
+      "fwd_iat_std",
+      "fwd_iat_total",
+      "fwd_packets_s",
+      "idle_max",
+      "idle_mean",
+      "idle_min",
+      "idle_std"
+    ],
+    "reverse": [
+      "bwd_header_length",
+      "bwd_iat_max",
+      "bwd_iat_mean",
+      "bwd_iat_min",
+      "bwd_iat_std",
+      "bwd_iat_total",
+      "bwd_packet_length_max",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_min",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "init_win_bytes_backward",
+      "subflow_bwd_bytes",
+      "total_backward_packets",
+      "total_length_of_bwd_packets"
+    ],
+    "counters": [
+      "act_data_pkt_fwd",
+      "average_packet_size",
+      "bwd_packet_length_max",
+      "bwd_packet_length_mean",
+      "bwd_packet_length_min",
+      "bwd_packet_length_std",
+      "bwd_packets_s",
+      "flow_bytes_s",
+      "flow_packets_s",
+      "fwd_packet_length_max",
+      "fwd_packet_length_mean",
+      "fwd_packet_length_min",
+      "fwd_packet_length_std",
+      "fwd_packets_s",
+      "init_win_bytes_backward",
+      "init_win_bytes_forward",
+      "max_packet_length",
+      "min_packet_length",
+      "min_seg_size_forward",
+      "packet_length_mean",
+      "packet_length_std",
+      "packet_length_variance",
+      "subflow_bwd_bytes",
+      "total_backward_packets",
+      "total_fwd_packets",
+      "total_length_of_bwd_packets",
+      "total_length_of_fwd_packets"
+    ]
+  },
+  "mode": "clean"
+}

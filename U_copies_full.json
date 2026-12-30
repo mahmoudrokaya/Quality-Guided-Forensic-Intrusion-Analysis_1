@@ -1,0 +1,320 @@
+{
+  "stats": {
+    "dur": [
+      0.0,
+      0.0015445000026375055,
+      45.649635314941406
+    ],
+    "spkts": [
+      1.0,
+      2.0,
+      234.0
+    ],
+    "dpkts": [
+      0.0,
+      2.0,
+      400.0
+    ],
+    "sbytes": [
+      46.0,
+      424.0,
+      73383.62000000715
+    ],
+    "dbytes": [
+      0.0,
+      164.0,
+      474215.5300000005
+    ],
+    "rate": [
+      0.0,
+      3238.1068115234375,
+      1000000.0
+    ],
+    "sttl": [
+      0.0,
+      254.0,
+      254.0
+    ],
+    "dttl": [
+      0.0,
+      29.0,
+      252.0
+    ],
+    "sload": [
+      0.0,
+      883279.59375,
+      800000000.0
+    ],
+    "dload": [
+      0.0,
+      1424.6402587890625,
+      14642660.42000001
+    ],
+    "sloss": [
+      0.0,
+      0.0,
+      38.0
+    ],
+    "dloss": [
+      0.0,
+      0.0,
+      174.29000000000815
+    ],
+    "sinpkt": [
+      0.0010000000474974513,
+      0.2755360007286072,
+      60000.65625
+    ],
+    "dinpkt": [
+      0.0,
+      0.006000000052154064,
+      470.94197113037296
+    ],
+    "sjit": [
+      0.0,
+      0.0,
+      30792.50468750003
+    ],
+    "djit": [
+      0.0,
+      0.0,
+      9574.0986328125
+    ],
+    "swin": [
+      0.0,
+      0.0,
+      255.0
+    ],
+    "stcpb": [
+      0.0,
+      0.0,
+      4200384532.4800014
+    ],
+    "dtcpb": [
+      0.0,
+      0.0,
+      4198804951.0400004
+    ],
+    "dwin": [
+      0.0,
+      0.0,
+      255.0
+    ],
+    "tcprtt": [
+      0.0,
+      0.0,
+      0.2771392932534218
+    ],
+    "synack": [
+      0.0,
+      0.0,
+      0.15512452200055193
+    ],
+    "ackdat": [
+      0.0,
+      0.0,
+      0.14524828538298606
+    ],
+    "smean": [
+      45.0,
+      73.0,
+      1137.0
+    ],
+    "dmean": [
+      0.0,
+      44.0,
+      1252.0
+    ],
+    "trans_depth": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "response_body_len": [
+      0.0,
+      0.0,
+      3924.0
+    ],
+    "ct_srv_src": [
+      1.0,
+      5.0,
+      41.0
+    ],
+    "ct_state_ttl": [
+      0.0,
+      1.0,
+      6.0
+    ],
+    "ct_dst_ltm": [
+      1.0,
+      2.0,
+      34.0
+    ],
+    "ct_src_dport_ltm": [
+      1.0,
+      1.0,
+      34.0
+    ],
+    "ct_dst_sport_ltm": [
+      1.0,
+      1.0,
+      18.0
+    ],
+    "ct_dst_src_ltm": [
+      1.0,
+      3.0,
+      41.0
+    ],
+    "is_ftp_login": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "ct_ftp_cmd": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "ct_flw_http_mthd": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "ct_src_ltm": [
+      1.0,
+      3.0,
+      34.0
+    ],
+    "ct_srv_dst": [
+      1.0,
+      4.0,
+      41.0
+    ],
+    "is_sm_ips_ports": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "aliases": {},
+  "constant": [],
+  "views": {
+    "volume": [
+      "dbytes",
+      "dload",
+      "dloss",
+      "dmean",
+      "dpkts",
+      "rate",
+      "response_body_len",
+      "sbytes",
+      "sload",
+      "sloss",
+      "smean",
+      "spkts"
+    ],
+    "temporal": [
+      "ackdat",
+      "dinpkt",
+      "djit",
+      "dur",
+      "sinpkt",
+      "sjit",
+      "synack",
+      "tcprtt"
+    ],
+    "transport": [
+      "ackdat",
+      "dtcpb",
+      "dttl",
+      "dwin",
+      "is_sm_ips_ports",
+      "stcpb",
+      "sttl",
+      "swin",
+      "synack",
+      "tcprtt"
+    ],
+    "service": [
+      "ct_flw_http_mthd",
+      "ct_ftp_cmd",
+      "is_ftp_login",
+      "response_body_len",
+      "trans_depth"
+    ],
+    "directional": [
+      "dbytes",
+      "dinpkt",
+      "djit",
+      "dload",
+      "dloss",
+      "dmean",
+      "dpkts",
+      "dtcpb",
+      "dttl",
+      "dwin",
+      "sbytes",
+      "sinpkt",
+      "sjit",
+      "sload",
+      "sloss",
+      "smean",
+      "spkts",
+      "stcpb",
+      "sttl",
+      "swin"
+    ],
+    "context": [
+      "ct_dst_ltm",
+      "ct_dst_sport_ltm",
+      "ct_dst_src_ltm",
+      "ct_src_dport_ltm",
+      "ct_src_ltm",
+      "ct_srv_dst",
+      "ct_srv_src",
+      "ct_state_ttl"
+    ]
+  },
+  "blocks": {
+    "timing": [
+      "ackdat",
+      "dinpkt",
+      "djit",
+      "dload",
+      "dur",
+      "rate",
+      "sinpkt",
+      "sjit",
+      "sload",
+      "synack",
+      "tcprtt"
+    ],
+    "reverse": [
+      "dbytes",
+      "dinpkt",
+      "djit",
+      "dload",
+      "dloss",
+      "dmean",
+      "dpkts",
+      "dtcpb",
+      "dttl",
+      "dwin"
+    ],
+    "counters": [
+      "dbytes",
+      "dload",
+      "dloss",
+      "dmean",
+      "dpkts",
+      "rate",
+      "response_body_len",
+      "sbytes",
+      "sload",
+      "sloss",
+      "smean",
+      "spkts"
+    ]
+  },
+  "mode": "copies"
+}

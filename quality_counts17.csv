@@ -1,0 +1,16 @@
+dataset,split,view,n,fields,missing,entries,mixed_hashes,mixed_rows
+17,train,volume,298084,50,296,14904200,4,8
+17,train,temporal,298084,23,0,6855932,4,8
+17,train,transport,298084,3,0,894252,4,8
+17,train,flags_errors,298084,6,0,1788504,4,8
+17,train,directional,298084,33,0,9836772,4,8
+17,validation,volume,79621,50,102,3981050,0,0
+17,validation,temporal,79621,23,0,1831283,0,0
+17,validation,transport,79621,3,0,238863,0,0
+17,validation,flags_errors,79621,6,0,477726,0,0
+17,validation,directional,79621,33,0,2627493,0,0
+17,test,volume,121687,50,186,6084350,1,2
+17,test,temporal,121687,23,0,2798801,1,2
+17,test,transport,121687,3,0,365061,1,2
+17,test,flags_errors,121687,6,0,730122,1,2
+17,test,directional,121687,33,0,4015671,1,2
